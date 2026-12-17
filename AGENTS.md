@@ -7,11 +7,14 @@ designs in this workspace. It applies to every future session here.
   stored inside this folder. Standalone graphics: `pdf/`, `png/`,
   `_source/`. New projects: `projects/<project-slug>/` with `stitch/`,
   `pdf/`, `png/` subfolders.
-- Websites and apps built afterwards from a design go in that project's
-  `web/` / `app/` subfolder in this folder — not elsewhere.
+- For websites/apps: store only the *design for* the website/app here
+  (Stitch screens/HTML, `DESIGN.md`, screenshots, PDF/PNG exports in
+  `projects/<project-slug>/`). Do NOT store the actual built
+  website/app code in this folder — the built site/app lives elsewhere;
+  only its design is archived here.
 - Never leave design artifacts only in Downloads or temp folders.
 - After each new design is finished, commit the new files in this
   folder's git repo and push to GitHub (`origin`). One design = one
-  commit (plus its built website/app when that is done).
+  commit.
 - Generated `.zip` archives are gitignored; regenerate them from the
   committed PDF/PNG/source files when needed.

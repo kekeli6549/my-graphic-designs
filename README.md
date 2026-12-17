@@ -1,9 +1,11 @@
 # My Graphic Designs
 
 Permanent archive for all designs made with Stitch — graphic designs
-(PDFs and pictures for print/social) and the websites/apps later built
-from those designs. Everything lives in this folder and is pushed to
-GitHub after each new design so it is saved.
+(PDFs and pictures for print/social) and designs *for* websites/apps
+(the Stitch screens/exports), not the actual built website/app code.
+The built website/app itself lives elsewhere; only its design is
+archived here. Everything design-related lives in this folder and is
+pushed to GitHub after each new design so it is saved.
 
 ## Structure
 
@@ -17,16 +19,15 @@ Existing print pack (Church Holiday Flyer Designs — see `PRINT_NOTES.md`):
 New designs — one folder per project:
 
 - `projects/<project-slug>/`
-  - `stitch/` — Stitch export: HTML, `DESIGN.md`, screenshots
+  - `stitch/` — Stitch export: HTML, `DESIGN.md`, screenshots (for a
+    website/app design, this is the design archived here — not the
+    built website/app code, which lives elsewhere)
   - `pdf/` — exported print PDFs
   - `png/` — exported pictures
-  - `web/` — website built from the design
-  - `app/` — app built from the design
 
 ## Workflow rule
 
-After each new design (and after each website/app built from a design)
-in this folder:
+After each new design in this folder:
 
 1. Save all source, PDF and picture files inside this folder — never in
    Downloads or a temp folder.
