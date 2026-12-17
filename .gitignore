@@ -1,0 +1,17 @@
+# Generated archive — regenerable from pdf/, png/ and _source/
+*.zip
+
+# Web / app builds (source is kept, build output is not)
+node_modules/
+dist/
+build/
+.next/
+out/
+.turbo/
+
+# Secrets / local files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
