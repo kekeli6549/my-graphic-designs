@@ -17,6 +17,12 @@ const FLYERS = [
   { slug: 'crossover-suya-night-flyer-16x9',          w: 1280, h: 720  },
   { slug: 'crossover-suya-night-flyer-2x3-print',     w: 800,  h: 1200 },
   { slug: 'crossover-suya-night-flyer-4x5-social',    w: 800,  h: 1000 },
+  { slug: 'sunday-service-wrapped-worship-joy-4x5',             w: 800,  h: 1000 },
+  { slug: 'sunday-service-wrapped-word-music-2x3',              w: 800,  h: 1200 },
+  { slug: 'sunday-service-wrapped-fellowship-service-16x9',     w: 1280, h: 720 },
+  { slug: 'sunday-service-wrapped-collage-7-4x5',               w: 800,  h: 1000 },
+  { slug: 'sunday-service-wrapped-collage-8-2x3',               w: 800,  h: 1200 },
+  { slug: 'sunday-service-wrapped-collage-9-16x9',              w: 1280, h: 720 },
 ];
 
 const args = process.argv.slice(2);
